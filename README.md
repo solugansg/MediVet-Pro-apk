@@ -1,11 +1,10 @@
-# MediVet Pro — Distribución de APK (SoluGAN SG)
+﻿# MediVet Pro — Distribución de APK (SoluGAN SG)
 
-Repositorio exclusivo para distribución oficial de binarios Android (`.apk`) de **MediVet Pro** (`com.solugansg.medivetpro`).
+Binario oficial firmado con **Shorebird OTA** (versión **`1.0.0+1`**, **V 301226-1907**, **61.2 MB**).
 
-- **Código fuente:** `https://github.com/solugansg/MediVet-Pro`
-- **Modelo comercial:** Gratuita para siempre (sin suscripciones, con posible publicidad/patrocinios futuros).
-- **Regla de publicación (§25.7):** solo se publican binarios oficiales generados con **`shorebird release android --artifact=apk`** (firmados con keystore de producción y acompañados de `release_version.json`). Prohibido subir APKs `debug` o manuales sin Shorebird.
-
-## Estado actual
-- Repositorio vinculado y listo.
-- Pendiente del primer release oficial tras vincular **Firebase (`google-services.json` + `lib/firebase_options.dart`)**, **`shorebird init`** y **Keystore de producción**.
+- **Descarga directa Android:** https://github.com/solugansg/MediVet-Pro-apk/raw/main/MediVetPro.apk
+- **SHA-256:** `85c3cdfce51b033796c7065512344ae8cca19122edab178754b2a3f4a5af7824`
+- **Package ID:** `com.solugansg.medivetpro`
+- **Shorebird App ID:** `403ba8e6-c8c3-4049-bfe1-1d178b926b40`
+- **Código fuente:** https://github.com/solugansg/MediVet-Pro
+- **Páginas legales:** https://web-solugan-sg.web.app/medivet-pro/privacidad.html

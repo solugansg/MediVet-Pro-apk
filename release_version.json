@@ -1,8 +1,14 @@
-{
-  "appName": "MediVet Pro",
-  "packageId": "com.solugansg.medivetpro",
-  "version": "1.0.0+1",
-  "displayVersion": "V 291226-1812",
-  "status": "pending_first_shorebird_release",
-  "updatedAt": "2026-12-30T16:50:00-05:00"
+﻿{
+    "apkSizeMb":  61.2,
+    "apkSha256":  "85c3cdfce51b033796c7065512344ae8cca19122edab178754b2a3f4a5af7824",
+    "downloadUrl":  "https://github.com/solugansg/MediVet-Pro-apk/raw/main/MediVetPro.apk",
+    "version":  "1.0.0+1",
+    "packageId":  "com.solugansg.medivetpro",
+    "apkFile":  "MediVetPro.apk",
+    "apkSizeBytes":  64126937,
+    "updatedAt":  "2026-12-30T19:07:11-05:00",
+    "status":  "published",
+    "displayVersion":  "V 301226-1907",
+    "shorebirdAppId":  "403ba8e6-c8c3-4049-bfe1-1d178b926b40",
+    "appName":  "MediVet Pro"
 }
