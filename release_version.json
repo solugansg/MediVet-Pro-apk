@@ -1,17 +1,14 @@
-{
-    "version":  "1.0.2+3",
-    "apkFile":  "MediVetPro.apk",
-    "appName":  "MediVet Pro",
-    "apkSha256":  "8b9258d2b4e1237f6dacbb83b0a62afad0721e19444f874fe1cb2184e950b916",
-    "shorebirdAppId":  "403ba8e6-c8c3-4049-bfe1-1d178b926b40",
-    "signingCertSha256":  "41:3A:A0:EC:45:C2:50:59:2D:0F:06:1D:7E:67:F8:AB:81:28:7F:0A:B1:C8:68:15:85:EC:67:C8:DB:16:26:62",
-    "status":  "published",
-    "apkSizeMb":  61.4,
-    "displayVersion":  "V 311226-2004",
-    "downloadUrl":  "https://github.com/solugansg/MediVet-Pro-apk/raw/main/MediVetPro.apk",
-    "packageId":  "com.solugansg.medivetpro",
-    "updatedAt":  "2026-12-31T20:12:20-05:00",
-    "apkSizeBytes":  64393169,
-    "catalogVersion":  16,
-    "catalogProducts":  1400
+﻿{
+    "source":  "shorebird release android --artifact=apk",
+    "flutter_version":  "3.47.5",
+    "display_version":  "V 010127-1809",
+    "platform":  "android",
+    "apk_sha256":  "44c17a64e0d9245603828289a2ca803ded230e1198159d3f0a297551b578cf79",
+    "signing_sha256":  "41:3A:A0:EC:45:C2:50:59:2D:0F:06:1D:7E:67:F8:AB:81:28:7F:0A:B1:C8:68:15:85:EC:67:C8:DB:16:26:62",
+    "release_version":  "1.0.3+4",
+    "app_id":  "403ba8e6-c8c3-4049-bfe1-1d178b926b40",
+    "published_at":  "2027-01-01T18:12:56-05:00",
+    "apk_bytes":  65506953,
+    "catalog_version":  17,
+    "catalog_products":  1399
 }
