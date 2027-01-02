@@ -1,14 +1,14 @@
 ﻿{
     "source":  "shorebird release android --artifact=apk",
-    "catalog_products":  1605,
+    "catalog_products":  1613,
     "flutter_version":  "3.47.5",
-    "display_version":  "V 010127-2146",
+    "display_version":  "V 010127-2339",
     "platform":  "android",
-    "apk_sha256":  "e52153fd631c862c6b764405022ec2c74b5f04c7aa243db2e172e121dbf9d78d",
+    "apk_sha256":  "d8618fde0b6bd678905da5ff658c74f091c6e7d5883eba4135979a137abf10de",
     "signing_sha256":  "41:3A:A0:EC:45:C2:50:59:2D:0F:06:1D:7E:67:F8:AB:81:28:7F:0A:B1:C8:68:15:85:EC:67:C8:DB:16:26:62",
-    "release_version":  "1.0.5+6",
+    "release_version":  "1.0.6+7",
     "app_id":  "403ba8e6-c8c3-4049-bfe1-1d178b926b40",
-    "published_at":  "2027-01-01T21:50:42-05:00",
-    "apk_bytes":  65595813,
-    "catalog_version":  19
+    "published_at":  "2027-01-01T23:41:56-05:00",
+    "apk_bytes":  65567029,
+    "catalog_version":  21
 }
